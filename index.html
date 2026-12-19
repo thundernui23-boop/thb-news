@@ -108,6 +108,7 @@ async function loadNews(manual){
     $('updated').innerText = 'อัปเดตล่าสุด: '+(d.generatedAt ? new Date(d.generatedAt).toLocaleString('th-TH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}) : '—');
     if(manual) toast('รีเฟรชแล้ว');
   }catch(e){
+    if(window.__NEWS_FALLBACK){ render(window.__NEWS_FALLBACK); $('updated').innerText='ออฟไลน์ — ใช้ข้อมูลสำรอง'; if(manual) toast('ใช้ข้อมูลสำรอง (ออฟไลน์)'); return; }
     $('list').innerHTML='<div class="loading">โหลดข่าวไม่สำเร็จ — ต้องต่ออินเทอร์เน็ต</div>';
     $('updated').innerText='ออฟไลน์';
   }
