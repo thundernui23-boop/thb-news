@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>THB News | ข่าวเศรษฐกิจที่กระทบค่าเงินบาท</title>
+<meta name="theme-color" content="#0EA5E9">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="THB News">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0F172A; --card:#1E293B; --card2:#273449; --text:#E2E8F0; --muted:#94A3B8;
+    --accent:#38BDF8; --accent2:#818CF8; --border:#334155; --r:16px; --rs:10px;
+    --fx:#F59E0B; --th:#34D399; --cn:#F472B6; --oil:#FB923C; --globe:#A78BFA;
+  }
+  body.light{
+    --bg:#F1F5F9; --card:#FFFFFF; --card2:#F1F5F9; --text:#0F172A; --muted:#64748B;
+    --accent:#0284C7; --accent2:#4F46E5; --border:#E2E8F0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;font-family:'Mitr',sans-serif;-webkit-tap-highlight-color:transparent}
+  body{background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:24px}
+  .wrap{max-width:520px;margin:0 auto;padding:14px}
+  .head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .title{font-size:20px;font-weight:600;background:linear-gradient(135deg,#38BDF8,#818CF8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .head-right{display:flex;align-items:center;gap:8px}
+  .tsw{position:relative;width:52px;height:28px;flex:0 0 auto}
+  .tsw input{opacity:0;width:0;height:0}
+  .tslider{position:absolute;inset:0;background:#475569;border:1px solid var(--border);border-radius:999px;transition:.2s;cursor:pointer}
+  .tslider:before{content:"🌙";position:absolute;width:22px;height:22px;left:3px;top:2px;background:#fff;border-radius:50%;transition:.2s;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1}
+  .tsw input:checked+.tslider{background:#FDE68A}
+  .tsw input:checked+.tslider:before{content:"☀️";transform:translateX(24px)}
+  .sub{font-size:11px;color:var(--muted);margin:6px 0 14px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+  .btn{background:var(--card2);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer}
+  .cat{margin-top:14px}
+  .cat-head{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin-bottom:8px}
+  .dot{width:8px;height:8px;border-radius:50%}
+  .impact{font-size:11px;color:var(--muted);margin-bottom:8px;line-height:1.5;padding-left:16px}
+  .item{display:block;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;margin-bottom:8px;text-decoration:none;color:inherit}
+  .item:active{transform:scale(.995)}
+  .item .t{font-size:14px;font-weight:500;line-height:1.45}
+  .item .m{font-size:11px;color:var(--muted);margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+  .badge{font-size:10px;padding:2px 7px;border-radius:6px;background:var(--card2);border:1px solid var(--border)}
+  .loading{text-align:center;color:var(--muted);padding:40px 0}
+  .foot{font-size:11px;color:var(--muted);text-align:center;margin-top:16px;line-height:1.6}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--accent);color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;transition:.3s;opacity:0}
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="title">📰 THB News</div>
+    <div class="head-right">
+      <label class="tsw" title="สลับโหมด มืด / สว่าง">
+        <input type="checkbox" id="themeSwitch" onchange="toggleTheme(this.checked)"><span class="tslider"></span>
+      </label>
+      <button class="btn" onclick="loadNews(true)">↻</button>
+    </div>
+  </div>
+  <div class="sub">
+    <span id="updated">กำลังโหลด...</span>
+    <span style="font-size:10px;color:var(--muted)">v1</span>
+  </div>
+  <div id="list"><div class="loading">กำลังโหลดข่าวเศรษฐกิจ...</div></div>
+  <div class="foot">
+    ข่าวเศรษฐกิจโลก–ไทย ที่มีผลต่อการวิเคราะห์ค่าเงินบาท (อัปเดตอัตโนมัติวันละครั้ง 09:00 น.)<br>
+    ที่มา: Google News (รวบรวมจากสำนักข่าว) · ไม่ใช่คำแนะนำการลงทุน
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const CAT = {
+  th:   {name:'🇹🇭 ไทย / ค่าเงินบาท', color:'var(--th)',  impact:'ปัจจัยในประเทศ (ธปท. เงินเฟ้อ ส่งออก ทุนสำรอง) กระทบค่าเงินบาทโดยตรง'},
+  us:   {name:'🇺🇸 สหรัฐ / เฟด',      color:'var(--fx)',  impact:'ดอกเบี้ย/เงินเฟ้อสหรัฐ → ทิศทางดอลลาร์ กระทบเงินบาทโดยตรง'},
+  cn:   {name:'🇨🇳 จีน / เอเชีย',      color:'var(--cn)',  impact:'เศรษฐกิจจีน/เอเชีย → การค้า เงินทุนไหล และค่าเงินภูมิภาค'},
+  oil:  {name:'🛢️ น้ำมัน / สินค้าโภคภัณฑ์', color:'var(--oil)', impact:'ราคาน้ำมัน/ทอง → เงินเฟ้อนำเข้าและดุลการค้าไทย'},
+  globe:{name:'🌐 ตลาดโลก / ความเสี่ยง', color:'var(--globe)', impact:'บรรยากาศตลาดโลกและความเสี่ยง → ค่าเงินปลอดภัย/เงินทุนไหล'}
+};
+const ORDER = ['th','us','cn','oil','globe'];
+
+function $(id){return document.getElementById(id);}
+function toast(m){const t=$('toast');t.innerText=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2000);}
+function applyTheme(light){document.body.classList.toggle('light',!!light);const s=$('themeSwitch');if(s)s.checked=!!light;}
+function toggleTheme(l){localStorage.setItem('thbntheme',l?'light':'dark');applyTheme(l);}
+
+function timeAgo(iso){
+  if(!iso) return '';
+  const d=new Date(iso); if(isNaN(d)) return '';
+  const h=Math.floor((Date.now()-d.getTime())/3600000);
+  if(h<1) return 'เมื่อสักครู่';
+  if(h<24) return h+' ชม.ที่แล้ว';
+  return Math.floor(h/24)+' วันที่แล้ว';
+}
+
+async function loadNews(manual){
+  $('updated').innerText='กำลังโหลด...';
+  try{
+    const r = await fetch('news.json?t='+Date.now());
+    const d = await r.json();
+    render(d);
+    $('updated').innerText = 'อัปเดตล่าสุด: '+(d.generatedAt ? new Date(d.generatedAt).toLocaleString('th-TH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}) : '—');
+    if(manual) toast('รีเฟรชแล้ว');
+  }catch(e){
+    $('list').innerHTML='<div class="loading">โหลดข่าวไม่สำเร็จ — ต้องต่ออินเทอร์เน็ต</div>';
+    $('updated').innerText='ออฟไลน์';
+  }
+}
+
+function render(d){
+  const items = (d.items||[]);
+  if(!items.length){ $('list').innerHTML='<div class="loading">ยังไม่มีข่าว</div>'; return; }
+  let html='';
+  ORDER.forEach(cat=>{
+    const list = items.filter(x=>(x.category||'globe')===cat);
+    if(!list.length) return;
+    const c = CAT[cat];
+    html += `<div class="cat">
+      <div class="cat-head"><span class="dot" style="background:${c.color}"></span>${c.name}</div>
+      <div class="impact">${c.impact}</div>
+      ${list.map(x=>`<a class="item" href="${x.link||'#'}" target="_blank" rel="noopener">
+        <div class="t">${escapeHtml(x.title)}</div>
+        <div class="m"><span class="badge">${escapeHtml(x.source||'')}</span><span>${timeAgo(x.published)}</span></div>
+      </a>`).join('')}
+    </div>`;
+  });
+  $('list').innerHTML = html;
+}
+
+function escapeHtml(s){return String(s||'').replace(/[&<>"']/g,t=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[t]));}
+
+applyTheme(localStorage.getItem('thbntheme')==='light');
+loadNews(false);
+setInterval(()=>{ if(!document.hidden) loadNews(false); }, 900000); // 15 นาที
+if('serviceWorker' in navigator){ window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); }
+</script>
+</body>
+</html>
