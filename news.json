@@ -1,73 +1,83 @@
 {
- "generatedAt": "2026-12-19T11:33:54.425464+00:00",
+ "generatedAt": "2026-12-19T11:34:06.471353+00:00",
  "dateLocal": "19/12/2026",
  "count": 10,
  "items": [
   {
-   "title": "ศูนย์วิจัยกสิกรไทย คาดกนง.คงดอกเบี้ย 1% นัดสุดท้ายปี 69 | การเงินธนาคาร",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBRFVZUDB6T1haa1UtVTNKc2FfMVlXOFZvYnhZMjJxRzJoeTlZWXA5cEZqb0FOMHlEWmVQbnNPR0NiemQxWEs2Ty1SSFRRUS02TlpDb0NR?oc=5",
-   "source": "LINE TODAY",
-   "published": "2026-12-19T03:41:26+00:00",
+   "title": "เงินบาทอ่อนค่าสุดในรอบ 20 เดือน เผชิญปัจจัยกดดันส่งท้ายปี ตลาดกังวลส่วนต่างดอกเบี้ยสหรัฐ-ไทย",
+   "titleOrig": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fcmdwN3NqYVRwbl9pMjNWdlhWUzd5RXgwQmthQXNOMHB0cG5FZ0hzTHp6MWkyVFlsS1RPb3dtQmdaWWI1M2toOG9zMXlXcEoyejJDVExfTlI4SjlPTHlCSVlrd0ZNdjg0QlpJMEhB?oc=5",
+   "source": "Head Topics",
+   "published": "2026-12-18T11:10:00+00:00",
    "category": "th"
   },
   {
-   "title": "ราคาทองวันนี้ (19 ธ.ค.) เปิดตลาด ปรับขึ้น 250 บาท/บาททองคำ ราคาทองรูปพรรณ ขายออกบาทละ 60,200",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQkNGUUx2bDIxelpReDhId3Fob2huQ1p6bXlfbTFPTzZXQ1hncDNKeTIybGdjanA0Q0toZkNDYzZ3YmdTeXhkYVBxTkdaZFhKTzFzSQ?oc=5",
-   "source": "วารสารการเงินธนาคาร",
-   "published": "2026-12-19T02:16:30+00:00",
-   "category": "th"
-  },
-  {
-   "title": "แบงก์ชาติรัสเซียประกาศคงดอกเบี้ยที่ระดับ 14%",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TcWc0cVJCS0JZejVSX25lRHctYkRKWGJQY1dCX1VEQnRaUERPaGtEcDk4amtfWFdBdEY2Znh2V1ZLYXRqamh5RENJUjNremww?oc=5",
+   "title": "ภาวะตลาดเงินบาท: ปิด 34.18/20 อ่อนค่าจากช่วงเช้า รับราคาทองร่วง คาดกรอบต้นสัปดาห์หน้า 34.00-34.20",
+   "titleOrig": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15Q3VjbDhYWjAtV3BIaFBWVDhnTTk0QjJCYUJtckU3QWlWS2tXVVFHbnNHamV3MUdpTHRUeEVoNUVySUJZNmN4MTJoOE0tMDhf?oc=5",
    "source": "สำนักข่าวอินโฟเควสท์",
-   "published": "2026-12-18T18:44:28+00:00",
+   "published": "2026-12-18T10:32:00+00:00",
    "category": "th"
   },
   {
-   "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "title": "สนค.-ธปท. เดินหน้าพัฒนาดัชนีเงินเฟ้อ สะท้อนค่าครองชีพจริง",
+   "titleOrig": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTV80R3VYYmhORXI3S19reldGWnRTcEI5Q1BDQkRZWExQSDJfVWx3cWRxVFNLR29ra3ZMVE10R3ZiRV9qeFNTYmFmM3EtRE1RLWtROQ?oc=5",
+   "source": "วารสารการเงินธนาคาร",
+   "published": "2026-12-18T08:53:00+00:00",
+   "category": "th"
+  },
+  {
+   "title": "Wall St Week: ข้อมูลเงินเฟ้อล่วงหน้าพาดหัวข่าวสัปดาห์วันหยุดสั้นลง เนื่องจากนักลงทุนหวังว่าจะมีการชุมนุมซานต้า",
+   "titleOrig": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
    "source": "Reuters",
    "published": "2026-12-19T02:21:46+00:00",
    "category": "us"
   },
   {
-   "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+   "title": "การต่อสู้กับภาวะเงินเฟ้อของ Kevin Warsh ถือเป็น 'ความรักที่ยากลำบาก' สำหรับ Wall Street",
+   "titleOrig": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZktWbTdQM1ZJaWlwOHZpU3dXWjlnOGMtc1VHRWtzbG5lXzRXUU1NcVhURzlxeEowRTFIWm1tY1d0SGdKSm9JVDIxWHZBdC1XbU1HRmNpb2x3Ungwb3B6MHdFUWc4ejFRdXVYaHZrRTliTTQ2ODFTQjdHY1M2cFNDd3U2N2E?oc=5",
    "source": "Financial Times",
    "published": "2026-12-18T20:44:52+00:00",
    "category": "us"
   },
   {
-   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+   "title": "หุ้นสหรัฐฯ ร่วงลงจากภาวะเงินเฟ้อ, Nvidia, ความกลัวการระดมทุนของ AI",
+   "titleOrig": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
    "source": "WSJ",
    "published": "2026-12-18T20:22:55+00:00",
    "category": "us"
   },
   {
-   "title": "Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar",
+   "title": "ทองคำร่วงเป็นสัปดาห์ที่สองติดต่อกันท่ามกลางการเดิมพันขึ้นอัตราดอกเบี้ยของเฟดและค่าเงินดอลลาร์ที่มีเสถียรภาพ",
+   "titleOrig": "Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGdqS0sybFJOWkhIa1d0eTZiR2dZSElkNldzQ0pqNU9ycnVRTy1uUld3bWxBWjRZaTJNUmotWlpyaHNySXZtZ1NBTm9fREZTY2V1bURLRjhGalRWcWF3eW1BR0dnNXBCYlVqZ1VLd3RlLWRNWC1rcEZJd3FhZ29KelFqNGdTeWlvRGU5YUdrNExCYllYd1ZWc2tHMnc4V2tKV3dwVTJKdExpNHNKMXlUcFU5a05ZTmZjeTl5Ui1iX0lKZzFBTGc?oc=5",
    "source": "Investing.com India",
    "published": "2026-12-18T13:02:38+00:00",
    "category": "oil"
   },
   {
-   "title": "Motilal Oswal's commodity bets for 2027: Buy gold, silver and copper on dips",
+   "title": "การเดิมพันสินค้าโภคภัณฑ์ของ Motilal Oswal ในปี 2570: ซื้อทองคำ เงิน และทองแดงในช่วงขาลง",
+   "titleOrig": "Motilal Oswal's commodity bets for 2027: Buy gold, silver and copper on dips",
    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPQUlsd1A3dDRoSGlzY3ZNSFU1M0FkOHhMTkU3c2FJMm11MmlTR2Y3QzVBYWU2RGhoQTRzTDJXT0J1cUhrS19JbVdSVDdMQkZNSERoOWpaRWNWRFV5dE9wbFd1aHVKYjlHNzNCcTEzaGtadEp1My1MaVJXM29IdFBlNkl2dFhXUXlOX1hGZjZnLWNKT1B2ZkgyM0VROWRBNFFqTDZQWEZVb243NTBZM1EwYVR5cS1MeUFha0YxYmRFQ3VpQno5bGlZTjdmOWhHek9BaW9OaHdKUEcxa2tyRmJGY2loX2xXSlRQRjFBVzhQaXdUNjNBV0k2RFZFYnR3MEZha293M0htQ184bFhKMmVWbkRnVXdoRXlpTk1tZEFhd256dDR5Tk5HN3dpUk9qczhsMG5xWFRFZHlxdEHSAcACQVVfeXFMUDBzd09kdnh6c1JWLVQ4VkQtaXBzdzVuTjBscWN2WVRaaFBWTWtwZW1sOWVHcXVNLVgxMFJxaFg0Z3hQU3BRYWVhdkhCWW1ESWlrVVhhanM5UzlxT1Fic0x4LXcwOURfeDlpbEtLUGNpMHBEUGx0Z2E3amxmMlVKb1daaGtJcnhIbnpfbXd5LUNQVXdMQnBNakZnRnRlYThRWGtLNlBWclJjOWhrdUFyX2s4X2VRSF9tYmo2QndMU1BqdXEzTWVOUlVUdlRMUUJ5QXY2RUdHS0VRcWR2Y1lFR3A2blBreEZwNXVFQzBQV3JTakhsMzl2Nkl4azNMX1BseHM0c3Y0dWdfZ0FsOWhPRlpUNGFWQUJqdk44dzNDaWwzcmhCOHdYcnJhamh3UmJkdW5SbnNQNlplTWxxUGhzZ24?oc=5",
    "source": "CNBC TV18",
    "published": "2026-12-18T10:06:59+00:00",
    "category": "oil"
   },
   {
-   "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
+   "title": "การตัดสินใจของ Fed, ECB, BoE และ BoJ จะกำหนดแนวโน้มอัตราดอกเบี้ยทั่วโลกในปี 2570",
+   "titleOrig": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVzE0dDFWT0M5QW5IaTBzWC1tZFBfNVRmUlRDYUVkV1JhWlF4ZHc5dm9fLUhCRDNrTTBDMWQ0V1pER2xyck1Oc3JJejYxZURaazhWYmVfa0ZrSjNBYkUzTHVISWhlUXBlM09GNGl0cFRZWExtTGg4VVNzbzc3TV91WnpXTjctdU9KcXNMTk5VanFtdDFVQnlpSi0xVWhHQ21Kd3gxVUlUNnJRaFhHSFlFUDNqMk00N0JjX1FtSUF6ZnN0eWtX?oc=5",
    "source": "Investing.com",
    "published": "2026-12-18T20:56:27+00:00",
    "category": "globe"
   },
   {
-   "title": "Central Banks End 2026 Treading Carefully",
+   "title": "ธนาคารกลางสิ้นสุดปี 2569 ดำเนินไปอย่างระมัดระวัง",
+   "titleOrig": "Central Banks End 2026 Treading Carefully",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTBsX1lpUlRUaUpCaWtjWTh6cG5DMzN6dDhkZ1hKdG1MT1VhdzA5MVlEaFB1TlBrUXRfQzRmQ1NCVk05VkhQblNpYXVqbW9TREpsOU9fSXRnRzFTYjVYM3A0dlFOS2tfUjhKWF9QMENYOVVIVm9zN3YzcEtIZFBpc0wxSXpYcHdqcEJDSndwY0FuMGItUU5KaGlLQQ?oc=5",
    "source": "Bloomberg",
    "published": "2026-12-19T03:18:54+00:00",
