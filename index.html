@@ -126,6 +126,7 @@ function render(d){
       <div class="impact">${c.impact}</div>
       ${list.map(x=>`<a class="item" href="${x.link||'#'}" target="_blank" rel="noopener">
         <div class="t">${escapeHtml(x.title)}</div>
+        ${x.titleOrig?`<div style="font-size:11px;color:var(--muted);margin-top:4px;font-style:italic">${escapeHtml(x.titleOrig)}</div>`:''}
         <div class="m"><span class="badge">${escapeHtml(x.source||'')}</span><span>${timeAgo(x.published)}</span></div>
       </a>`).join('')}
     </div>`;
